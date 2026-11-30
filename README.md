@@ -13,6 +13,7 @@ Public records include an [externally operated automated rerun](https://github.c
 | Current results, coverage and limitations | [Measurement board](https://councilof.ai/board/) |
 | Test methods and grading rules | [Methodology](https://councilof.ai/methodology/) |
 | Check a supported signed record | [Free verifier](https://councilof.ai/gspc-verify/) |
+| Recompute a public capsule batch | [Offline replay](https://github.com/CSOAI-ORG/councilof-ai/blob/master/docs/public/independent-verifier-trial.md#recompute-a-capsule-batch-offline) |
 | Published corrections | [Corrections ledger](https://councilof.ai/corrections/) |
 | Documented external use and its limits | [Operating evidence](https://councilof.ai/traction/) |
 | Read evidence from your software | [Connection guide](https://councilof.ai/connect/) |
