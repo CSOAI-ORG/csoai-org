@@ -25,9 +25,9 @@ Counts and measurement dates belong to the [live board data](https://councilof.a
 
 ## Our role
 
-Council of AI measures and publishes evidence. It does not certify or accredit AI systems, issue legal-compliance determinations, or sell ranking positions. Verification is free. Paid evidence work has a defined scope and does not purchase a favourable result. Our own models are disclosed separately from public rankings.
+Council of AI measures and publishes evidence (measurement, not certification; not a notified body). It does not certify or accredit AI systems, issue legal-compliance determinations, or sell ranking positions. Verification is free. Paid evidence work has a defined scope and does not purchase a favourable result. Our own models are disclosed separately from public rankings.
 
-**MEOK is a CSOAI product.** Its [public workspace](https://meok.ai/) reads Council's public evidence and lets users retain a transcript. Product capabilities and availability must be checked on the current MEOK site; they are not endorsements or measurement results.
+**MEOK is operated separately by MEOK AI Labs.** Its [public workspace](https://meok.ai/) reads Council's public evidence and lets users retain a transcript. Product capabilities and availability must be checked on the current MEOK site; they are not endorsements or measurement results.
 
 ## Source and contributions
 
