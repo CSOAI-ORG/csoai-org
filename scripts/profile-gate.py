@@ -257,12 +257,16 @@ def gate(files: list[Path]) -> tuple[bool, list[str]]:
     return (not findings), findings
 
 
-SELFTEST_GOOD = """# Example
-`totals.public_count` = **33 axes · 23 measured**
-> **23 axes measured · 14 model comparisons**
-33 rows — MEASURED 23, UNMEASURED 10
-Measurement, not certification. We are not a notified body.
-"""
+def _selftest_good() -> str:
+    b, _ = live_board()
+    tot, meas, unm = board_counts(b) if b else (34, 34, 0)
+    return (
+        f"# Example\n"
+        f"`totals.public_count` = **{tot} axes · {meas} measured**\n"
+        f"> **{meas} axes measured · 14 model comparisons**\n"
+        f"{tot} rows — MEASURED {meas}, UNMEASURED {unm}\n"
+        f"Measurement, not certification. We are not a notified body.\n"
+    )
 
 SELFTEST_BAD_COUNT = """# Example
 `totals.public_count` = **22 axes · 22 measured**
@@ -293,7 +297,7 @@ def selftest() -> int:
     failures: list[str] = []
     try:
         cases = [
-            ("good", SELFTEST_GOOD, True),
+            ("good", _selftest_good(), True),
             ("stale-count", SELFTEST_BAD_COUNT, False),
             ("overclaim", SELFTEST_BAD_OVERCLAIM, False),
             ("codename", SELFTEST_BAD_CODENAME, False),
